@@ -1,0 +1,6 @@
+*.env
+wechat.env
+wechat-output/
+__pycache__/
+*.py[cod]
+.venv/
